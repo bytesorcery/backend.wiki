@@ -1,1 +1,1 @@
-# Mapped Knowledge of [Cross-Origin Resource Sharing](https://en.wikipedia.org/wiki/Factory_object-oriented_programming).
+# Mapped Knowledge of [Cross-Origin Resource Sharing](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
